@@ -263,8 +263,33 @@
 
 # presentation("Donald",12)
 
-def saluer(nom="Utilisateur"):
-    print(f"Bonjour {nom}")
-saluer()    
-saluer("Donald")
+# def saluer(nom="Utilisateur"):
+#     print(f"Bonjour {nom}")
+# saluer()    
+# saluer("Donald")
+
+# Créer une fonction carre(nombre) qui retourne le carré d’un nombre.
+# def carre(nombre):
+#     return nombre*nombre
+# print(carre(2))
+
+# Créer une fonction est_pair(nombre) :
+# def est_pair(nombre):
+#     if nombre % 2 == 0:
+#         print("le nombre est pair")
+#         return True
+#     else :
+#         print("Le nombre est impair")
+#         return False
+    
+# print(est_pair(3))
+
+# Créer une fonction moyenne(liste) qui retourne la moyenne des nombres d’une liste.
+
+# def moyenne(liste):
+#     return sum(liste) / len(liste)
+
+# nombres = [1, 2, 3, 4, 5]
+# print(moyenne(nombres))
+
 
